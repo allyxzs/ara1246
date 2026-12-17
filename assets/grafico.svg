@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 548" role="img" aria-label="Supplier bottleneck thermometer">
+<rect width="920" height="548" fill="#170d05"/>
+<text x="40" y="48" font-family="monospace" font-size="25" font-weight="700" fill="#fff3e6">ARA 1246 — Supplier bottleneck thermometer</text>
+<text x="40" y="78" font-family="monospace" font-size="14" fill="#fdba74">risk 0–100 · delay · defects · cost · communication · dependency</text>
+<rect x="250.0" y="100" width="137.5" height="392" fill="#1d2b12"/>
+<rect x="387.5" y="100" width="110.0" height="392" fill="#33270c"/>
+<rect x="497.5" y="100" width="110.0" height="392" fill="#3a1e0c"/>
+<rect x="607.5" y="100" width="192.5" height="392" fill="#3d1414"/>
+<text x="242.0" y="530" font-family="monospace" font-size="13" fill="#fed7aa">0</text>
+<text x="379.5" y="530" font-family="monospace" font-size="13" fill="#fed7aa">25</text>
+<text x="489.5" y="530" font-family="monospace" font-size="13" fill="#fed7aa">45</text>
+<text x="599.5" y="530" font-family="monospace" font-size="13" fill="#fed7aa">65</text>
+<text x="792.0" y="530" font-family="monospace" font-size="13" fill="#fed7aa">100</text>
+<text x="40" y="138" font-family="monospace" font-size="15" font-weight="700" fill="#ffedd5">Prisma Componentes</text>
+<rect x="250" y="118" width="550" height="26" rx="13" fill="#2a1a0d"/>
+<rect x="250" y="118" width="454.9" height="26" rx="13" fill="#fb923c"/>
+<circle cx="704.9" cy="131" r="17" fill="#fdba74" stroke="#fff7ed" stroke-width="2"/>
+<text x="818" y="138" font-family="monospace" font-size="16" font-weight="700" fill="#fff3e6">82.7 critical</text>
+<text x="40" y="202" font-family="monospace" font-size="15" font-weight="700" fill="#ffedd5">Terra Química</text>
+<rect x="250" y="182" width="550" height="26" rx="13" fill="#2a1a0d"/>
+<rect x="250" y="182" width="304.7" height="26" rx="13" fill="#fb923c"/>
+<circle cx="554.7" cy="195" r="17" fill="#fdba74" stroke="#fff7ed" stroke-width="2"/>
+<text x="818" y="202" font-family="monospace" font-size="16" font-weight="700" fill="#fff3e6">55.4 high</text>
+<text x="40" y="266" font-family="monospace" font-size="15" font-weight="700" fill="#ffedd5">Nordal Aços</text>
+<rect x="250" y="246" width="550" height="26" rx="13" fill="#2a1a0d"/>
+<rect x="250" y="246" width="286.6" height="26" rx="13" fill="#fb923c"/>
+<circle cx="536.5" cy="259" r="17" fill="#fdba74" stroke="#fff7ed" stroke-width="2"/>
+<text x="818" y="266" font-family="monospace" font-size="16" font-weight="700" fill="#fff3e6">52.1 high</text>
+<text x="40" y="330" font-family="monospace" font-size="15" font-weight="700" fill="#ffedd5">Vetor Embalagens</text>
+<rect x="250" y="310" width="550" height="26" rx="13" fill="#2a1a0d"/>
+<rect x="250" y="310" width="267.9" height="26" rx="13" fill="#fb923c"/>
+<circle cx="517.9" cy="323" r="17" fill="#fdba74" stroke="#fff7ed" stroke-width="2"/>
+<text x="818" y="330" font-family="monospace" font-size="16" font-weight="700" fill="#fff3e6">48.7 high</text>
+<text x="40" y="394" font-family="monospace" font-size="15" font-weight="700" fill="#ffedd5">Lume Insumos</text>
+<rect x="250" y="374" width="550" height="26" rx="13" fill="#2a1a0d"/>
+<rect x="250" y="374" width="79.2" height="26" rx="13" fill="#fb923c"/>
+<circle cx="329.2" cy="387" r="17" fill="#fdba74" stroke="#fff7ed" stroke-width="2"/>
+<text x="818" y="394" font-family="monospace" font-size="16" font-weight="700" fill="#fff3e6">14.4 low</text>
+<text x="40" y="458" font-family="monospace" font-size="15" font-weight="700" fill="#ffedd5">Alba Logística</text>
+<rect x="250" y="438" width="550" height="26" rx="13" fill="#2a1a0d"/>
+<rect x="250" y="438" width="76.5" height="26" rx="13" fill="#fb923c"/>
+<circle cx="326.4" cy="451" r="17" fill="#fdba74" stroke="#fff7ed" stroke-width="2"/>
+<text x="818" y="458" font-family="monospace" font-size="16" font-weight="700" fill="#fff3e6">13.9 low</text>
+</svg>
